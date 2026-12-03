@@ -24,11 +24,12 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Ubuntu',
 .who{padding:26px 4px 6px}
 h1{margin:0;font-size:30px;line-height:1.1;font-weight:700;letter-spacing:.2px}
 .role{margin:6px 0 0;color:var(--gold2);font-weight:500;font-size:17px}
-.bar{width:44px;height:2px;background:var(--gold);margin:16px 0 4px}
+.bar{width:44px;height:2px;background:var(--gold);margin:16px 0 22px}
 .save{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;margin:20px 0 8px;border:0;border-radius:14px;background:var(--gold);color:#141414;font:700 17px 'Ubuntu',sans-serif;cursor:pointer}
 .save:focus-visible,.row:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 .save svg{width:20px;height:20px}
-.msg{min-height:20px;margin:0 0 10px;font-size:14px;color:var(--mute);text-align:center}
+.msg{margin:4px 2px 14px;padding:12px 14px;border:1px solid rgba(179,133,26,.55);border-radius:12px;font-size:15px;line-height:1.45;color:var(--ink);background:#141414}
+.msg b{color:var(--gold2)}
 .list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .row{display:flex;align-items:center;gap:14px;padding:14px 16px;min-height:60px;color:var(--ink);text-decoration:none;border-top:1px solid var(--line)}
 .row:first-child{border-top:0}
@@ -59,11 +60,6 @@ footer{margin-top:30px;text-align:center;font-size:13px;color:var(--mute)}
     <p class="role">Président · Groupe CLEXYS</p>
     <div class="bar"></div>
   </section>
-
-  <a class="save" href="yannick-schulz.vcf">
-    <svg viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M16 11h6"/></svg>
-    Ajouter aux contacts
-  </a>
   
   <nav class="list" aria-label="Coordonnées">
     <a class="row" href="tel:+33630021115">
