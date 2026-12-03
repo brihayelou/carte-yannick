@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Schulz;Yannick;;;
+FN:Yannick Schulz
+ORG:CLEXYS
+TITLE:Président
+TEL;TYPE=CELL:+33630021115
+EMAIL;TYPE=WORK:ys@concept-sol.com
+URL:https://clexys.fr
+ADR;TYPE=WORK:;;Rue des Molettes – Zac du Chevalement;Roost-Warendin;;59286;France
+END:VCARD
